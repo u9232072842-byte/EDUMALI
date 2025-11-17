@@ -3,6 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
+import { WhatsAppWidget } from '@/components/whatsapp-widget';
 
 export const metadata: Metadata = {
   title: 'Edu Mali - Éducation pour un Avenir Meilleur',
@@ -24,6 +25,7 @@ export default function RootLayout({
       <body className="font-body antialiased">
         <Header />
         <main>{children}</main>
+        <WhatsAppWidget />
         <Footer />
         <Toaster />
       </body>

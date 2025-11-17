@@ -75,7 +75,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Edu Mali. Tous droits réservés.</p>
+          <p>&copy; {new Date().getFullYear()} Edu Mali. Par YATTARA Ousmane tous droits réservés.</p>
         </div>
       </div>
     </footer>
