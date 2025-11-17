@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Happy Malian children studying outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1524069290683-0457abfe42c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlsZHJlbiUyMHN0dWR5aW5nfGVufDB8fHx8MTc2MzMzOTUzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children studying"
+    },
+    {
+      "id": "activity-1",
+      "description": "Child doing homework with help from a tutor",
+      "imageUrl": "https://images.unsplash.com/photo-1621002784630-86bd2fd2e9e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGlsZCUyMGhvbWV3b3JrfGVufDB8fHx8MTc2MzMzOTUzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child homework"
+    },
+    {
+      "id": "activity-2",
+      "description": "Children playing soccer in a field",
+      "imageUrl": "https://images.unsplash.com/photo-1647627611823-d08fa901678e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGlsZHJlbiUyMHBsYXlpbmd8ZW58MHx8fHwxNzYzMzAxMTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children playing"
+    },
+    {
+      "id": "activity-3",
+      "description": "Group of parents in a discussion circle",
+      "imageUrl": "https://images.unsplash.com/photo-1758686254457-6aaca1ca78e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXJlbnRzJTIwbWVldGluZ3xlbnwwfHx8fDE3NjMzMzk1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parents meeting"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Portrait of a smiling African woman",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMzMjg2OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Portrait of a smiling African man",
+      "imageUrl": "https://images.unsplash.com/photo-1607031542107-f6f46b5d54e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyODUxOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Portrait of a smiling African child",
+      "imageUrl": "https://images.unsplash.com/photo-1595280983913-0d2e57a2fc43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGlsZCUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MzMxMDQwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child portrait"
+    },
+    {
+      "id": "avatar-4",
+      "description": "Portrait of a professional African woman",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019236-17f8177b81e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjMzMjYzNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "avatar-5",
+      "description": "Portrait of a professional African man",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYzMjk1Njk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "avatar-6",
+      "description": "Portrait of a friendly African man",
+      "imageUrl": "https://images.unsplash.com/photo-1596106167565-b74163c5b427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmllbmRseSUyMG1hbnxlbnwwfHx8fDE3NjMyOTI3MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "friendly man"
+    },
+    {
+      "id": "blog-1",
+      "description": "A rural schoolhouse in Mali",
+      "imageUrl": "https://images.unsplash.com/photo-1636202339022-7d67f7447e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxydXJhbCUyMHNjaG9vbHxlbnwwfHx8fDE3NjMzMzk1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rural school"
+    },
+    {
+      "id": "blog-2",
+      "description": "A mother holding her child's hand",
+      "imageUrl": "https://images.unsplash.com/photo-1658928785630-78f3cda48e58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3RoZXIlMjBjaGlsZHxlbnwwfHx8fDE3NjMzMTE3MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mother child"
+    },
+    {
+      "id": "blog-3",
+      "description": "Children's drawings on a table",
+      "imageUrl": "https://images.unsplash.com/photo-1607211851821-8be3cd6146f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGlsZHJlbiUyMGFydHxlbnwwfHx8fDE3NjMzMzk1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children art"
+    },
+    {
+      "id": "project-context",
+      "description": "A wide shot of a village in Mali",
+      "imageUrl": "https://images.unsplash.com/photo-1707078854133-769c82bfc7b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWxpJTIwdmlsbGFnZXxlbnwwfHx8fDE3NjMzMzk1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mali village"
+    },
+    {
+      "id": "contact-hero",
+      "description": "A close-up of a hand writing a letter",
+      "imageUrl": "https://images.unsplash.com/photo-1550592704-6c76defa9985?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYW5kJTIwd3JpdGluZ3xlbnwwfHx8fDE3NjMzMzk1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand writing"
+    },
+    {
+      "id": "zone-dioila",
+      "description": "Market scene in Dioila, Mali",
+      "imageUrl": "https://images.unsplash.com/photo-1761197675023-2246979d0a73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYXJrZXQlMjBzY2VuZXxlbnwwfHx8fDE3NjMyMzg2MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "market scene"
+    },
+    {
+      "id": "zone-ngolobougou",
+      "description": "Lush green landscape near Ngolobougou, Mali",
+      "imageUrl": "https://images.unsplash.com/uploads/1412026095116d2b0c90e/3bf33993?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjMzMDMxNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green landscape"
+    }
+  ]
 }
